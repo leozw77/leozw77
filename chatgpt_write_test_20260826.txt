@@ -1,0 +1,3 @@
+GitHub connector write test.
+Created by ChatGPT on 2026-08-26.
+This file verifies branch/file write capability.
